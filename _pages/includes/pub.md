@@ -8,8 +8,8 @@
 - ``SSTD 2025`` LLMs Meet Cross-Modal Time Series Analytics: Overview and Directions, Chenxi Liu, **Hao Miao**, Cheng Long, Yan Zhao, Ziyue Li, Panos Kalnis. [Homepage](https://llm-cmts.github.io/)
 
 # 📝 Publications 
-- ``AAAI 2027`` [ORBITER: Conflict-Aware Decision-Making for Agentic Last-Mile Delivery](), Mingzhao LI, Chenxi Liu, Yan Zhao, **Hao Miao**\#. <b><font color="red">[CCF A]</font></b>
-- ``AAAI 2027`` [ViTexSZ: Heterogeneous Vision–Text Knowledge Distillation for EEG Seizure Detection](), Chenxi Liu, Mingzhao LI, Yicong Liu, **Hao Miao**\#, Hongyuan Zhang, Ziyi Chen, Gaofeng Meng. <b><font color="red">[CCF A]</font></b>
+- ``AAAI 2027`` [ORBITER: Conflict-Aware Decision-Making for Agentic Last-Mile Delivery](), Mingzhao Li, Chenxi Liu, Yan Zhao, **Hao Miao**\#. <b><font color="red">[CCF A]</font></b>
+- ``AAAI 2027`` [ViTexSZ: Heterogeneous Vision–Text Knowledge Distillation for EEG Seizure Detection](), Chenxi Liu, Mingzhao Li, Yicong Liu, **Hao Miao**\#, Hongyuan Zhang, Ziyi Chen, Gaofeng Meng. <b><font color="red">[CCF A]</font></b>
 - ``AAAI 2027`` [Efficient Multimodal Generative Recommendation with Latent Narrative Reasoning](), Chenxing Wang, Nantao Zheng, **Hao Miao**\#, Juyuan Wang, Xinke Jiang, Yuchen Fang, Aolin li, Haijun Wu. <b><font color="red">[CCF A]</font></b>
 - ``SIGKDD 2027`` [MM-ISTS: Cooperating Irregularly Sampled Time Series Forecasting with Multimodal Vision-Text LLMs](), Zhi Lei, Chenxi Liu, **Hao Miao**\#, Wanghui Qiu, Bin Yang, Chenjuan Guo. <b><font color="red">[CCF A]</font></b>
 - ``PVLDB 2027`` [Protocol-Aware Benchmark for Urban Spatio-Temporal Forecasting: Temporal Information Integration and Zero-Value Handling](), Wenchao Weng, Zekai Shen, Yuchen Fang, Yimei Zhang, **Hao Miao**, Yan Zhao, Guojiang Shen, Huaiyu Wan, Xiangjie Kong, Kai Zheng, Feng Xia. <b><font color="red">[CCF A]</font></b>
