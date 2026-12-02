@@ -20,6 +20,7 @@
 </style>  
 <div class="scrollable-area">  
     <ul>
+        <li><em>2026.10</em>: Three papers accepted by AAAI 2027. </li>
         <li><em>2026.10</em>: Serve as AC for WWW 2027. </li>
         <li><em>2026.09</em>: Four papers accepted by ICDE 2027. </li>
         <li><em>2026.08</em>: Happy to serve as an Editorial Board Member in Academia AI and Applications. </li>
