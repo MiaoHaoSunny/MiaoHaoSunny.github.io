@@ -8,6 +8,7 @@
 - ``SSTD 2025`` LLMs Meet Cross-Modal Time Series Analytics: Overview and Directions, Chenxi Liu, **Hao Miao**, Cheng Long, Yan Zhao, Ziyue Li, Panos Kalnis. [Homepage](https://llm-cmts.github.io/)
 
 # 📝 Publications 
+- ``ICLR 2027`` [MemTime: Hippocampus-Inspired Agents for Adaptive Time Series Forecasting with Evolving Memory](), Minjun Cao, Ming Cheng, **Hao Miao**\#, Chenxi Liu, Senzhang Wang. <b><font color="red">[CCF A]</font></b>
 - ``AAAI 2027`` [ORBITER: Conflict-Aware Decision-Making for Agentic Last-Mile Delivery](), Mingzhao Li, Chenxi Liu, Yan Zhao, **Hao Miao**\#. <b><font color="red">[CCF A]</font></b>
 - ``AAAI 2027`` [ViTexSZ: Heterogeneous Vision–Text Knowledge Distillation for EEG Seizure Detection](), Chenxi Liu, Mingzhao Li, Yicong Liu, **Hao Miao**\#, Hongyuan Zhang, Ziyi Chen, Gaofeng Meng. <b><font color="red">[CCF A]</font></b>
 - ``AAAI 2027`` [Efficient Multimodal Generative Recommendation with Latent Narrative Reasoning](), Chenxing Wang, Nantao Zheng, **Hao Miao**\#, Juyuan Wang, Xinke Jiang, Yuchen Fang, Aolin li, Haijun Wu. <b><font color="red">[CCF A]</font></b>
